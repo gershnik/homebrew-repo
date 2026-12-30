@@ -1,6 +1,6 @@
 cask "wsddn" do
-  version "1.28"
-  sha256 "63a6f798766d677fca0284f4d8e43c8532a4fa50063b7f8f4fde019fcbddb193"
+  version "2.0"
+  sha256 "7a9336c98e2a83142ef80b79713ea0a32c0560f5bb5be07a11d822e687dd23bd"
 
   url "https://github.com/gershnik/wsdd-native/releases/download/v#{version.major_minor}/wsddn-macos-#{version.major_minor}.pkg"
   name "WS-Discovery Host Daemon"
